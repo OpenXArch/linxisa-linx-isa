@@ -1,17 +1,17 @@
 [submodule "compiler/llvm"]
 	path = compiler/llvm
-	url = https://github.com/LinxISA/llvm-project.git
+	url = https://github.com/OpenXArch/linxisa-llvm-project.git
 	branch = main
 	update = checkout
 [submodule "kernel/linux"]
 	path = kernel/linux
-	url = https://github.com/LinxISA/linux.git
+	url = https://github.com/OpenXArch/linxisa-linux.git
 	branch = main
 	update = checkout
 	ignore = dirty
 [submodule "emulator/qemu"]
 	path = emulator/qemu
-	url = https://github.com/LinxISA/qemu.git
+	url = https://github.com/OpenXArch/linxisa-qemu.git
 	branch = master
 	update = checkout
 [submodule "tools/pyCircuit"]
@@ -21,12 +21,12 @@
 	update = checkout
 [submodule "lib/glibc"]
 	path = lib/glibc
-	url = https://github.com/LinxISA/glibc.git
+	url = https://github.com/OpenXArch/linxisa-glibc.git
 	branch = master
 	update = checkout
 [submodule "lib/musl"]
 	path = lib/musl
-	url = https://github.com/LinxISA/musl.git
+	url = https://github.com/OpenXArch/linxisa-musl.git
 	branch = master
 	update = checkout
 [submodule "rtl/LinxCore"]
@@ -36,7 +36,7 @@
 	update = checkout
 [submodule "workloads/pto_kernels"]
 	path = workloads/pto_kernels
-	url = https://github.com/LinxISA/PTO-Kernel.git
+	url = https://github.com/OpenXArch/linxisa-pto-kernel.git
 	branch = main
 	update = checkout
 [submodule "skills/linx-skills"]
